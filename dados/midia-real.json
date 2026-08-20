@@ -1,0 +1,50 @@
+{
+ "veinci.com": {
+  "ativos": 500,
+  "truncado": true,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios, teto de 500 da coleta"
+ },
+ "atoleajewelry.com": {
+  "ativos": 500,
+  "truncado": true,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ },
+ "beautifulearthboutique.com": {
+  "ativos": 211,
+  "truncado": false,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ },
+ "indigolune.com": {
+  "ativos": 323,
+  "truncado": false,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ },
+ "avariajewelry.com": {
+  "ativos": 405,
+  "truncado": false,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ },
+ "oliviajewelry.com": {
+  "ativos": 318,
+  "truncado": false,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ },
+ "sylviangrant.com": {
+  "ativos": 338,
+  "truncado": false,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ },
+ "tulas.co": {
+  "ativos": 500,
+  "truncado": true,
+  "medido_em": "2026-08-19",
+  "metodo": "contagem por página na Biblioteca de Anúncios (teto de 500 da coleta)"
+ }
+}

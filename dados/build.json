@@ -1,0 +1,1127 @@
+{
+  "_gerado_por": "raio-x-nova/build-json.mjs · esquema v2",
+  "_nota": "ARQUIVO GERADO. Não editar à mão: a próxima consolidação sobrescreve. O que muda, muda no conteudo.mjs do nicho.",
+  "marca": {
+    "nome": "Everwear",
+    "pais": "US",
+    "moeda": "USD",
+    "idioma": "en",
+    "paleta": {
+      "bg": "#FAF7F2",
+      "bg2": "#FFFFFF",
+      "primary": "#B08D57",
+      "accent": "#2E4A46",
+      "ink": "#1C1B19",
+      "good": "#2E4A46",
+      "line": "#9C978E"
+    },
+    "fontes": {
+      "titulo": {
+        "nome": "Fraunces",
+        "handle": "fraunces_n7"
+      },
+      "corpo": {
+        "nome": "Inter",
+        "handle": "inter_n4"
+      }
+    },
+    "logo": "",
+    "announcement": ""
+  },
+  "tema": {
+    "settings": {}
+  },
+  "colecoes": [
+    {
+      "handle": "waterproof",
+      "titulo": "Waterproof Everyday",
+      "descricao_html": "<p>Toda peça com banho PVD e garantia de não escurecer.</p>",
+      "_papel": "coleção herói · destino do tráfego pago",
+      "_regra": "Toda peça com banho PVD e garantia de não escurecer"
+    },
+    {
+      "handle": "sensitive-skin",
+      "titulo": "Sensitive Skin Safe",
+      "descricao_html": "<p>Peça hipoalergênica, sem níquel.</p>",
+      "_papel": "objeção · captura busca de cauda longa",
+      "_regra": "Peça hipoalergênica, sem níquel"
+    },
+    {
+      "handle": "personalized",
+      "titulo": "Personalized",
+      "descricao_html": "<p>Toda peça que sai com nome, letra, data ou pedra escolhida pelo comprador.</p>",
+      "_papel": "escada de ticket · o ângulo que a líder de mercado não cobre",
+      "_regra": "Toda peça que sai com nome, letra, data ou pedra escolhida pelo comprador"
+    },
+    {
+      "handle": "initial",
+      "titulo": "Initials",
+      "descricao_html": "<p>Peça que sai com letra escolhida.</p>",
+      "_papel": "personalização · maior ticket médio",
+      "_regra": "Peça que sai com letra escolhida"
+    },
+    {
+      "handle": "morse-code",
+      "titulo": "Morse Code",
+      "descricao_html": "<p>Peça com mensagem codificada.</p>",
+      "_papel": "mecanismo próprio · presente",
+      "_regra": "Peça com mensagem codificada"
+    },
+    {
+      "handle": "birthstone",
+      "titulo": "Birthstones",
+      "descricao_html": "<p>Peça com pedra do mês.</p>",
+      "_papel": "personalização por data · pico em dezembro",
+      "_regra": "Peça com pedra do mês"
+    },
+    {
+      "handle": "layered-sets",
+      "titulo": "Layered Sets",
+      "descricao_html": "<p>Duas ou mais peças vendidas juntas.</p>",
+      "_papel": "ticket alto · sobe o carrinho médio",
+      "_regra": "Duas ou mais peças vendidas juntas"
+    },
+    {
+      "handle": "gift-sets",
+      "titulo": "Gift Sets",
+      "descricao_html": "<p>Peça que sai embalada com cartão.</p>",
+      "_papel": "ocasião · dezembro e aniversário",
+      "_regra": "Peça que sai embalada com cartão"
+    },
+    {
+      "handle": "necklaces",
+      "titulo": "Necklaces",
+      "descricao_html": "<p>Todos os colares.</p>",
+      "_papel": "prateleira por tipo · cliente que já sabe",
+      "_regra": "Todos os colares"
+    },
+    {
+      "handle": "earrings-bracelets",
+      "titulo": "Earrings & Bracelets",
+      "descricao_html": "<p>Tudo que não é colar.</p>",
+      "_papel": "fora do menu · prateleira por tipo, com só duas peças",
+      "_regra": "Tudo que não é colar"
+    },
+    {
+      "handle": "all",
+      "titulo": "Shop All",
+      "descricao_html": "<p>Todos os produtos ativos.</p>",
+      "_papel": "catálogo completo",
+      "_regra": "Todos os produtos ativos"
+    }
+  ],
+  "produtos": [
+    {
+      "handle": "the-everyday-one",
+      "titulo": "The Everyday One",
+      "tipo": "Jewelry",
+      "tags": [
+        "herói"
+      ],
+      "colecao": "layered-sets",
+      "preco": "49.00",
+      "de": null,
+      "sku": "TEO-01",
+      "status": "active",
+      "descricao_html": "<p>Most plated jewelry asks you to babysit it: take it off before the shower, before the gym, before the pool. This one does not.</p><p>A thick 18k gold PVD layer over 316L surgical steel means no green skin, no fading and no dull spots, even after months of daily wear. Put it on and forget it is there.</p><ul><li>18k gold PVD over 316L surgical steel</li><li>Waterproof, sweatproof, tarnish-free</li><li>Hypoallergenic, safe for sensitive skin</li><li>Backed by our lifetime no-tarnish promise</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Waterproof · Tarnish-free",
+        "lede": "Shower in it. Swim in it. Sleep in it. It stays gold.",
+        "proof": "Worn daily through showers, workouts and salt water by customers for over a year.",
+        "season": "Uso diário o ano inteiro, com pico de presente em dezembro."
+      },
+      "imagens": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sc83c7d3af9294aaf8594f2b227a57a30v.jpg"
+      ],
+      "fornecedor_url": "https://www.aliexpress.com/item/3256808595988075.html",
+      "base_fornecedor": "PureMax · pingente solitário banho ouro 18k em aço",
+      "custo_cotado": 4.48,
+      "papel": "herói"
+    },
+    {
+      "handle": "her-initial",
+      "titulo": "Her Initial",
+      "tipo": "Jewelry",
+      "tags": [
+        "upsell"
+      ],
+      "colecao": "personalized",
+      "preco": "54.00",
+      "de": null,
+      "sku": "HI-02",
+      "status": "active",
+      "descricao_html": "<p>A single initial, cut clean and small enough to wear with everything. Choose her letter, or yours.</p><p>It arrives in a gift box with a card you can write on, and it holds its color the same way everything else here does: through showers, workouts and salt water.</p><ul><li>Any letter A to Z</li><li>Waterproof and tarnish-free</li><li>Arrives gift-boxed with a blank card</li><li>Ships in 2 to 4 business days from the US</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Personalized · Ships in 2–4 days",
+        "lede": "One letter. The whole reason you bought it.",
+        "proof": "The personalization angle behind the longest-running ad in this market.",
+        "season": "Aniversário e dezembro; a busca por nome tem pico em janeiro."
+      },
+      "imagens": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0a6b559d0e8542d58865320453ba286db.jpeg"
+      ],
+      "fornecedor_url": "https://www.aliexpress.com/item/3256809403639371.html",
+      "base_fornecedor": "Colar de nome personalizado, aço inox banho ouro 18k",
+      "custo_cotado": 2.26,
+      "papel": "upsell"
+    },
+    {
+      "handle": "everyday-huggies",
+      "titulo": "Everyday Huggies",
+      "tipo": "Jewelry",
+      "tags": [
+        "upsell"
+      ],
+      "colecao": "waterproof",
+      "preco": "39.00",
+      "de": null,
+      "sku": "EH-03",
+      "status": "active",
+      "descricao_html": "<p>Small enough to sleep in, secure enough to forget. A hinged closure clicks shut and stays shut, in the same waterproof 18k gold finish as the rest of the collection.</p><p>If your ears react to cheap plating, these are the ones that will not fight back.</p><ul><li>Hinged huggie closure</li><li>Nickel-free, hypoallergenic</li><li>Waterproof and tarnish-free</li><li>Sold as a pair</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Hypoallergenic · Sleep-safe",
+        "lede": "The earrings you stop taking out.",
+        "proof": "Huggie earrings show the highest share of still-running ads in this category.",
+        "season": "Uso diário, sem sazonalidade marcada."
+      },
+      "imagens": [],
+      "fornecedor_url": null,
+      "base_fornecedor": "Argola huggie aço inox banhada",
+      "custo_cotado": 3.2,
+      "papel": "upsell"
+    },
+    {
+      "handle": "say-it-quietly",
+      "titulo": "Say It Quietly",
+      "tipo": "Jewelry",
+      "tags": [
+        "catálogo"
+      ],
+      "colecao": "personalized",
+      "preco": "44.00",
+      "de": null,
+      "sku": "SQ-04",
+      "status": "active",
+      "descricao_html": "<p>The beads spell a word in morse code: mom, sister, brave, a name, a date. To everyone else it reads as a delicate beaded chain. To her, it reads as the thing you wanted to say and could not fit on a card.</p><ul><li>Up to 8 characters</li><li>Comes with a card that decodes the word</li><li>Waterproof and tarnish-free</li><li>Adjustable 16 to 18 inch chain</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Personalized · Gift-boxed",
+        "lede": "The word is right there. Only you two can read it.",
+        "proof": "The only product mechanism in this market that no large competitor owns.",
+        "season": "Presente: Natal, Dia das Mães e aniversário."
+      },
+      "imagens": [],
+      "fornecedor_url": null,
+      "base_fornecedor": "Colar código morse em contas, aço inox",
+      "custo_cotado": 3.5,
+      "papel": "catálogo"
+    },
+    {
+      "handle": "the-stack",
+      "titulo": "The Stack",
+      "tipo": "Jewelry",
+      "tags": [
+        "bundle"
+      ],
+      "colecao": "layered-sets",
+      "preco": "89.00",
+      "de": null,
+      "sku": "TS-05",
+      "status": "active",
+      "descricao_html": "<p>Layering necklaces yourself means guessing three chain lengths and hoping they do not tangle. This set is pre-measured at 16, 18 and 20 inches so each piece sits where it should.</p><p>Wear all three, or break the set apart and wear one.</p><ul><li>Three chains: 16, 18 and 20 inches</li><li>Anti-tangle spacing</li><li>Waterproof and tarnish-free</li><li>Costs less than buying the three separately</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Set of three · Best value",
+        "lede": "The layered look, already figured out.",
+        "proof": "Layered necklace searches run at 14,800 a month in the US.",
+        "season": "Pico em novembro e dezembro."
+      },
+      "imagens": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Se94683d7c44d4e5599e5d3e450a35568y.jpg"
+      ],
+      "fornecedor_url": "https://www.aliexpress.com/item/3256806611456665.html",
+      "base_fornecedor": "SOMILIA · corrente prata 925 com banho ouro 18k (3 unidades)",
+      "custo_cotado": 7.19,
+      "papel": "bundle"
+    },
+    {
+      "handle": "the-anchor-chain",
+      "titulo": "The Anchor Chain",
+      "tipo": "Jewelry",
+      "tags": [
+        "catálogo"
+      ],
+      "colecao": "layered-sets",
+      "preco": "42.00",
+      "de": null,
+      "sku": "TAC-06",
+      "status": "active",
+      "descricao_html": "<p>No pendant, no charm, nothing to catch on a sweater. Just the chain, in the same 18k gold PVD finish that does not fade in water.</p><p>Wear it alone, or use it as the base of a stack.</p><ul><li>18k gold PVD over 316L surgical steel</li><li>Waterproof, sweatproof, tarnish-free</li><li>18 inch length with 2 inch extender</li><li>Hypoallergenic</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Waterproof · No pendant",
+        "lede": "The plain chain that survives everything else in your drawer.",
+        "proof": "The base piece every layered set is built on.",
+        "season": "Uso diário o ano inteiro."
+      },
+      "imagens": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S14081e128bb944a3b45a852b6abc1fe9f.jpg"
+      ],
+      "fornecedor_url": "https://www.aliexpress.com/item/3256806744936744.html",
+      "base_fornecedor": "Corrente lisa 4mm, prata 925 com banho ouro 18k",
+      "custo_cotado": 0.99,
+      "papel": "catálogo"
+    },
+    {
+      "handle": "her-birthstone",
+      "titulo": "Her Birthstone",
+      "tipo": "Jewelry",
+      "tags": [
+        "catálogo"
+      ],
+      "colecao": "personalized",
+      "preco": "52.00",
+      "de": null,
+      "sku": "HB-07",
+      "status": "active",
+      "descricao_html": "<p>Pick the month and the stone comes set in the same waterproof gold finish as the rest of the collection.</p><p>It is the difference between a necklace and a necklace that is clearly hers.</p><ul><li>All twelve birthstones available</li><li>Waterproof and tarnish-free</li><li>Arrives gift-boxed</li><li>Hypoallergenic setting</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Personalized · Choose the month",
+        "lede": "Her month, not a generic stone.",
+        "proof": "Birthstone appears in 46 of the running ads of the highest-volume competitor.",
+        "season": "Aniversário o ano inteiro; pico de presente em dezembro."
+      },
+      "imagens": [],
+      "fornecedor_url": null,
+      "base_fornecedor": "Colar com pedra de nascimento, aço inox banhado",
+      "custo_cotado": 4.15,
+      "papel": "catálogo"
+    },
+    {
+      "handle": "the-cuff",
+      "titulo": "The Cuff",
+      "tipo": "Jewelry",
+      "tags": [
+        "catálogo"
+      ],
+      "colecao": "waterproof",
+      "preco": "45.00",
+      "de": null,
+      "sku": "TC-08",
+      "status": "active",
+      "descricao_html": "<p>A rigid cuff with a small opening at the back, so it slides on and stays where you put it. No clasp to fail, no chain to tangle.</p><p>Same finish, same promise: it does not turn your wrist green.</p><ul><li>Adjustable rigid cuff, one size</li><li>Waterproof and tarnish-free</li><li>Nickel-free, hypoallergenic</li><li>Stacks with any of the chains</li></ul>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "Waterproof · One size",
+        "lede": "Put it on once. Leave it on.",
+        "proof": "Same PVD finish as the hero piece, tested in the same conditions.",
+        "season": "Uso diário, sem sazonalidade marcada."
+      },
+      "imagens": [],
+      "fornecedor_url": null,
+      "base_fornecedor": "Bracelete rígido aço inox banhado",
+      "custo_cotado": 3.71,
+      "papel": "catálogo"
+    }
+  ],
+  "addons": [
+    {
+      "handle": "gift-box-card",
+      "titulo": "Gift Box & Card",
+      "preco": "9.00",
+      "sku": "ADDON-GBC"
+    },
+    {
+      "handle": "make-it-hers",
+      "titulo": "Make It Hers",
+      "preco": "12.00",
+      "sku": "ADDON-MH"
+    }
+  ],
+  "paginas": [
+    {
+      "handle": "contact",
+      "titulo": "Contact",
+      "corpo_html": ""
+    },
+    {
+      "handle": "shipping-policy",
+      "titulo": "Shipping Policy",
+      "corpo_html": ""
+    },
+    {
+      "handle": "refund-policy",
+      "titulo": "Refund Policy",
+      "corpo_html": ""
+    },
+    {
+      "handle": "privacy-policy",
+      "titulo": "Privacy Policy",
+      "corpo_html": ""
+    },
+    {
+      "handle": "terms-of-service",
+      "titulo": "Terms of Service",
+      "corpo_html": ""
+    },
+    {
+      "handle": "our-story",
+      "titulo": "Our Story",
+      "corpo_html": "",
+      "template_suffix": "our-story"
+    }
+  ],
+  "menu": [
+    {
+      "tipo": "frontpage",
+      "titulo": "Home"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Personalized",
+      "handle": "personalized"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Initials",
+      "handle": "initial"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Morse Code",
+      "handle": "morse-code"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Birthstones",
+      "handle": "birthstone"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Layered Sets",
+      "handle": "layered-sets"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Gift Sets",
+      "handle": "gift-sets"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Necklaces",
+      "handle": "necklaces"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Shop All",
+      "handle": "all"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Waterproof Everyday",
+      "handle": "waterproof"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Sensitive Skin Safe",
+      "handle": "sensitive-skin"
+    }
+  ],
+  "bump_pdp": {
+    "handle": "gift-box-card"
+  },
+  "identidade_visual": {
+    "logos": [
+      {
+        "tipo": "wordmark",
+        "descricao": "Wordmark principal · Cabeçalho, e-mail e caixa de presente.",
+        "prompt": "Minimal wordmark logo for a daily-wear jewelry brand named \"Everwear\".\nTypography: clean geometric sans-serif, lowercase, slightly wide letter-spacing, very light weight.\nColor: brushed gold #B08D57 on transparent background.\nDetail: the two \"e\" letters share the exact same form, and the crossbar of the \"t\"-like stroke is absent; no icon, no symbol.\nComposition: horizontal lockup, no tagline, no frame, no gradient, no shadow.\nOutput: flat vector-style logo, transparent background, high resolution, centered.\nAvoid: script fonts, serif fonts, jewelry clip-art, sparkles, gradients, 3D bevel."
+      },
+      {
+        "tipo": "icone_perfil",
+        "descricao": "Ícone de perfil · Foto de perfil e favicon.",
+        "prompt": "Square brand icon for daily-wear jewelry brand \"Everwear\".\nConcept: a single continuous thin circle, slightly open at the top right, suggesting a clasp that never needs to be undone.\nColor: brushed gold #B08D57 on off-white #FAF7F2.\nStyle: flat, minimal, geometric, single stroke weight, no gradient, no shadow.\nComposition: mark centered, occupying about 55% of the square.\nOutput: 1080x1080, crisp edges, flat vector-style.\nAvoid: literal necklace drawings, gemstones, sparkles, 3D effects."
+      }
+    ]
+  },
+  "imagens_pdp": {
+    "fonte": "raio-x-nova · molde fixo de 11 posições (prompts.mjs)",
+    "sequencia": [
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_desktop",
+        "produto_handle": "the-everyday-one",
+        "descricao": "Banner da home, desktop",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: Banner da home, desktop, galeria de PDP da marca Everwear. Primeira dobra da home.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: desktop 2400x1200\n\nEditorial lifestyle photograph for a waterproof jewelry homepage banner.\nSubject: a woman around 30 stepping out of a shower or pool, hair wet and pushed back, water still on her skin, wearing a fine gold chain necklace and small gold huggie earrings that are clearly still bright and undamaged. Calm, unposed expression, looking slightly away from camera.\nSkin and hair realistic, minimal makeup, natural texture, visible pores, no retouching.\nLight: soft daylight from the left, clean highlights on wet skin, off-white and gold tones.\nBackground: pale plaster wall, out of focus, generous negative space on the RIGHT THIRD for headline text.\nFraming: horizontal, 85mm, shallow depth of field, framed from mid-chest up so the necklace is fully visible.\nOutput: photorealistic, 2400x1200, no text, no logo, no watermark.\nAvoid: studio catalog look, posed smiles at camera, water splash effects, jewelry close-up product shot."
+      },
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_mobile",
+        "produto_handle": "the-everyday-one",
+        "descricao": "Banner da home, celular",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: Banner da home, celular, galeria de PDP da marca Everwear. A mesma cena em vertical, e é a que a maioria vê.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: mobile 1080x1440\n\nSame scene, same woman, same wet hair and same light as the desktop banner, recomposed vertically.\nSubject in the lower two thirds, the necklace clearly visible at the center of the frame, negative space in the TOP THIRD for headline text.\nFraming: vertical 1080x1440, 85mm, shallow depth of field.\nOutput: photorealistic, no text, no logo, no watermark.\nAvoid: different model, different lighting, studio setting."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving.\nProduct: a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro), galeria de PDP da marca Everwear. Define a pessoa que aparece na galeria inteira deste produto. As posições 4 e 7 anexam esta imagem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: retrato 4:5\n\nPortrait photograph of a woman in her early 30s with wet hair, fresh out of a shower, natural skin, wearing a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving.\nFraming: chest-up, three-quarter angle, the piece clearly visible and in focus on the skin, her face soft-focused but recognizable.\nWardrobe: simple neutral top in cream or oatmeal, nothing that competes with the jewelry.\nSetting: plain warm interior wall, out of focus.\nLighting: shot on a Canon EOS R5 with 85mm f/1.4, shallow depth of field, natural window light from camera left, soft shadow falloff.\nFormat: vertical 4:5, 1800x2250px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 3 — detalhe macro",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 3 — detalhe macro, galeria de PDP da marca Everwear. Mata a objeção de \"parece barato\": mostra o acabamento de perto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nExtreme close-up macro photograph of a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving.\nFraming: the pendant fills 80% of the frame, resting on #FAF7F2 textured paper.\nDetail: show the clasp, the chain links and the surface finish with honest realism, including the faint tool marks a real piece has.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 4 — cena de uso",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 4 — cena de uso, galeria de PDP da marca Everwear. A peça no dia a dia. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"The Everyday One\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nLifestyle photograph of the same woman wearing a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving during a bathroom mirror in morning light.\nFraming: medium shot, she is doing something ordinary with her hands, the necklace visible at the neckline.\nSetting: warm domestic interior, soft daylight, lived-in but tidy.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 5 — escala na mão",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 5 — escala na mão, galeria de PDP da marca Everwear. Mata a objeção nº 1 em joia, que é tamanho. Sem isso vem a devolução.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: escala 1:1\n\nPhotograph of a woman's open palm holding a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving.\nPurpose: show TRUE SCALE. The pendant must read as its real size against the hand, not enlarged.\nFraming: top-down, hand fills the frame, natural skin texture and short unpainted nails.\nBackground: #FAF7F2 surface.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 6 — o presente montado",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 6 — o presente montado, galeria de PDP da marca Everwear. O que se compra não é a peça: é o presente pronto para entregar.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: presente 1:1\n\nStill life photograph of a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving presented inside an open gift box with a handwritten card beside it.\nProps: rigid box lined in #FAF7F2 fabric, a small cream card with real handwriting in ink (illegible cursive, no readable text), a length of narrow ribbon.\nComposition: flat lay, slight diagonal, generous negative space at the top for later text overlay.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, softer, with a gentle natural shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 7 — o momento da entrega",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 7 — o momento da entrega, galeria de PDP da marca Everwear. A emoção da compra. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"The Everyday One\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nCandid photograph of the same woman receiving the opened gift box containing a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving, hands of a second person visible offering it.\nExpression: genuine, understated surprise. Not staged joy, not a wide smile.\nSetting: a bathroom mirror in morning light, warm interior, soft daylight.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 8 — acabamento e gravação",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 8 — acabamento e gravação, galeria de PDP da marca Everwear. Justifica o preço mostrando o que o barato não tem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nMacro photograph of the engraving detail on a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving.\nDetail: crisp engraved lettering or hallmark on the metal, the depth of the cut catching light, tiny honest imperfection at the edge.\nBackground: #FAF7F2, heavily out of focus.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal, raking light to reveal depth.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 9 — as variantes",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 9 — as variantes, galeria de PDP da marca Everwear. Resolve \"e se ela preferir prata\" antes que a dúvida trave a compra.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\n\nProduct photograph of a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving shown in its available finishes side by side.\nLayout: the pieces arranged in a row with equal spacing, identical framing and identical lighting on each, so the only visible difference is the metal.\nBackground: seamless solid #FAF7F2.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 10 — lifestyle amplo (banner e anúncio)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 10 — lifestyle amplo (banner e anúncio), galeria de PDP da marca Everwear. É desta imagem que saem o banner da home e o criativo de anúncio. Precisa de espaço vazio para texto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: banner 16:9\n\nWide lifestyle photograph featuring a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving worn in a bathroom mirror in morning light.\nComposition: the subject sits in the RIGHT third of the frame; the LEFT half is intentionally empty for headline overlay.\nPalette: warm neutrals matching #FAF7F2, nothing saturated competing with the piece.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands, golden natural light.\nFormat: horizontal 16:9, 2560x1440px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-everyday-one",
+        "descricao": "Imagem 11 — o que vem na caixa",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 11 — o que vem na caixa, galeria de PDP da marca Everwear. Reduz dúvida de pós-compra e sustenta o preço com o que é entregue.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: flat lay 1:1\n\nFlat lay photograph of everything included with a fine 18k gold plated stainless steel chain necklace with a small solitaire pendant, no engraving.\nItems: the piece itself, the gift box, the card, a polishing cloth and a small care instruction slip.\nLayout: evenly spaced grid on #FAF7F2, shot straight from above, every item fully visible and unoverlapped.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, flat and even, minimal shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of a delicate 18k gold plated initial letter pendant on a thin chain.\nProduct: a delicate 18k gold plated initial letter pendant on a thin chain, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro), galeria de PDP da marca Everwear. Define a pessoa que aparece na galeria inteira deste produto. As posições 4 e 7 anexam esta imagem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: retrato 4:5\n\nPortrait photograph of a woman in her late 20s, minimal makeup, natural texture, wearing a delicate 18k gold plated initial letter pendant on a thin chain.\nFraming: chest-up, three-quarter angle, the piece clearly visible and in focus on the skin, her face soft-focused but recognizable.\nWardrobe: simple neutral top in cream or oatmeal, nothing that competes with the jewelry.\nSetting: plain warm interior wall, out of focus.\nLighting: shot on a Canon EOS R5 with 85mm f/1.4, shallow depth of field, natural window light from camera left, soft shadow falloff.\nFormat: vertical 4:5, 1800x2250px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 3 — detalhe macro",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 3 — detalhe macro, galeria de PDP da marca Everwear. Mata a objeção de \"parece barato\": mostra o acabamento de perto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nExtreme close-up macro photograph of a delicate 18k gold plated initial letter pendant on a thin chain.\nFraming: the pendant fills 80% of the frame, resting on #FAF7F2 textured paper.\nDetail: show the clasp, the chain links and the surface finish with honest realism, including the faint tool marks a real piece has.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 4 — cena de uso",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 4 — cena de uso, galeria de PDP da marca Everwear. A peça no dia a dia. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"Her Initial\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nLifestyle photograph of the same woman wearing a delicate 18k gold plated initial letter pendant on a thin chain during sitting by a window with a coffee.\nFraming: medium shot, she is doing something ordinary with her hands, the necklace visible at the neckline.\nSetting: warm domestic interior, soft daylight, lived-in but tidy.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 5 — escala na mão",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 5 — escala na mão, galeria de PDP da marca Everwear. Mata a objeção nº 1 em joia, que é tamanho. Sem isso vem a devolução.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: escala 1:1\n\nPhotograph of a woman's open palm holding a delicate 18k gold plated initial letter pendant on a thin chain.\nPurpose: show TRUE SCALE. The pendant must read as its real size against the hand, not enlarged.\nFraming: top-down, hand fills the frame, natural skin texture and short unpainted nails.\nBackground: #FAF7F2 surface.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 6 — o presente montado",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 6 — o presente montado, galeria de PDP da marca Everwear. O que se compra não é a peça: é o presente pronto para entregar.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: presente 1:1\n\nStill life photograph of a delicate 18k gold plated initial letter pendant on a thin chain presented inside an open gift box with a handwritten card beside it.\nProps: rigid box lined in #FAF7F2 fabric, a small cream card with real handwriting in ink (illegible cursive, no readable text), a length of narrow ribbon.\nComposition: flat lay, slight diagonal, generous negative space at the top for later text overlay.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, softer, with a gentle natural shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 7 — o momento da entrega",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 7 — o momento da entrega, galeria de PDP da marca Everwear. A emoção da compra. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"Her Initial\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nCandid photograph of the same woman receiving the opened gift box containing a delicate 18k gold plated initial letter pendant on a thin chain, hands of a second person visible offering it.\nExpression: genuine, understated surprise. Not staged joy, not a wide smile.\nSetting: sitting by a window with a coffee, warm interior, soft daylight.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 8 — acabamento e gravação",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 8 — acabamento e gravação, galeria de PDP da marca Everwear. Justifica o preço mostrando o que o barato não tem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nMacro photograph of the engraving detail on a delicate 18k gold plated initial letter pendant on a thin chain.\nDetail: crisp engraved lettering or hallmark on the metal, the depth of the cut catching light, tiny honest imperfection at the edge.\nBackground: #FAF7F2, heavily out of focus.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal, raking light to reveal depth.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 9 — as variantes",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 9 — as variantes, galeria de PDP da marca Everwear. Resolve \"e se ela preferir prata\" antes que a dúvida trave a compra.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\n\nProduct photograph of a delicate 18k gold plated initial letter pendant on a thin chain shown in its available finishes side by side.\nLayout: the pieces arranged in a row with equal spacing, identical framing and identical lighting on each, so the only visible difference is the metal.\nBackground: seamless solid #FAF7F2.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 10 — lifestyle amplo (banner e anúncio)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 10 — lifestyle amplo (banner e anúncio), galeria de PDP da marca Everwear. É desta imagem que saem o banner da home e o criativo de anúncio. Precisa de espaço vazio para texto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: banner 16:9\n\nWide lifestyle photograph featuring a delicate 18k gold plated initial letter pendant on a thin chain worn in sitting by a window with a coffee.\nComposition: the subject sits in the RIGHT third of the frame; the LEFT half is intentionally empty for headline overlay.\nPalette: warm neutrals matching #FAF7F2, nothing saturated competing with the piece.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands, golden natural light.\nFormat: horizontal 16:9, 2560x1440px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-initial",
+        "descricao": "Imagem 11 — o que vem na caixa",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 11 — o que vem na caixa, galeria de PDP da marca Everwear. Reduz dúvida de pós-compra e sustenta o preço com o que é entregue.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: flat lay 1:1\n\nFlat lay photograph of everything included with a delicate 18k gold plated initial letter pendant on a thin chain.\nItems: the piece itself, the gift box, the card, a polishing cloth and a small care instruction slip.\nLayout: evenly spaced grid on #FAF7F2, shot straight from above, every item fully visible and unoverlapped.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, flat and even, minimal shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of a pair of small hinged huggie hoop earrings in 18k gold finish.\nProduct: a pair of small hinged huggie hoop earrings in 18k gold finish, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro), galeria de PDP da marca Everwear. Define a pessoa que aparece na galeria inteira deste produto. As posições 4 e 7 anexam esta imagem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: retrato 4:5\n\nPortrait photograph of a woman in her early 30s, hair tucked behind the ear, wearing a pair of small hinged huggie hoop earrings in 18k gold finish.\nFraming: chest-up, three-quarter angle, the piece clearly visible and in focus on the skin, her face soft-focused but recognizable.\nWardrobe: simple neutral top in cream or oatmeal, nothing that competes with the jewelry.\nSetting: plain warm interior wall, out of focus.\nLighting: shot on a Canon EOS R5 with 85mm f/1.4, shallow depth of field, natural window light from camera left, soft shadow falloff.\nFormat: vertical 4:5, 1800x2250px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 3 — detalhe macro",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 3 — detalhe macro, galeria de PDP da marca Everwear. Mata a objeção de \"parece barato\": mostra o acabamento de perto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nExtreme close-up macro photograph of a pair of small hinged huggie hoop earrings in 18k gold finish.\nFraming: the pendant fills 80% of the frame, resting on #FAF7F2 textured paper.\nDetail: show the clasp, the chain links and the surface finish with honest realism, including the faint tool marks a real piece has.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 4 — cena de uso",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 4 — cena de uso, galeria de PDP da marca Everwear. A peça no dia a dia. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"Everyday Huggies\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nLifestyle photograph of the same woman wearing a pair of small hinged huggie hoop earrings in 18k gold finish during a close side profile in daylight.\nFraming: medium shot, she is doing something ordinary with her hands, the necklace visible at the neckline.\nSetting: warm domestic interior, soft daylight, lived-in but tidy.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 5 — escala na mão",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 5 — escala na mão, galeria de PDP da marca Everwear. Mata a objeção nº 1 em joia, que é tamanho. Sem isso vem a devolução.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: escala 1:1\n\nPhotograph of a woman's open palm holding a pair of small hinged huggie hoop earrings in 18k gold finish.\nPurpose: show TRUE SCALE. The pendant must read as its real size against the hand, not enlarged.\nFraming: top-down, hand fills the frame, natural skin texture and short unpainted nails.\nBackground: #FAF7F2 surface.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 6 — o presente montado",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 6 — o presente montado, galeria de PDP da marca Everwear. O que se compra não é a peça: é o presente pronto para entregar.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: presente 1:1\n\nStill life photograph of a pair of small hinged huggie hoop earrings in 18k gold finish presented inside an open gift box with a handwritten card beside it.\nProps: rigid box lined in #FAF7F2 fabric, a small cream card with real handwriting in ink (illegible cursive, no readable text), a length of narrow ribbon.\nComposition: flat lay, slight diagonal, generous negative space at the top for later text overlay.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, softer, with a gentle natural shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 7 — o momento da entrega",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 7 — o momento da entrega, galeria de PDP da marca Everwear. A emoção da compra. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"Everyday Huggies\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nCandid photograph of the same woman receiving the opened gift box containing a pair of small hinged huggie hoop earrings in 18k gold finish, hands of a second person visible offering it.\nExpression: genuine, understated surprise. Not staged joy, not a wide smile.\nSetting: a close side profile in daylight, warm interior, soft daylight.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 8 — acabamento e gravação",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 8 — acabamento e gravação, galeria de PDP da marca Everwear. Justifica o preço mostrando o que o barato não tem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nMacro photograph of the engraving detail on a pair of small hinged huggie hoop earrings in 18k gold finish.\nDetail: crisp engraved lettering or hallmark on the metal, the depth of the cut catching light, tiny honest imperfection at the edge.\nBackground: #FAF7F2, heavily out of focus.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal, raking light to reveal depth.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 9 — as variantes",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 9 — as variantes, galeria de PDP da marca Everwear. Resolve \"e se ela preferir prata\" antes que a dúvida trave a compra.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\n\nProduct photograph of a pair of small hinged huggie hoop earrings in 18k gold finish shown in its available finishes side by side.\nLayout: the pieces arranged in a row with equal spacing, identical framing and identical lighting on each, so the only visible difference is the metal.\nBackground: seamless solid #FAF7F2.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 10 — lifestyle amplo (banner e anúncio)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 10 — lifestyle amplo (banner e anúncio), galeria de PDP da marca Everwear. É desta imagem que saem o banner da home e o criativo de anúncio. Precisa de espaço vazio para texto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: banner 16:9\n\nWide lifestyle photograph featuring a pair of small hinged huggie hoop earrings in 18k gold finish worn in a close side profile in daylight.\nComposition: the subject sits in the RIGHT third of the frame; the LEFT half is intentionally empty for headline overlay.\nPalette: warm neutrals matching #FAF7F2, nothing saturated competing with the piece.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands, golden natural light.\nFormat: horizontal 16:9, 2560x1440px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "everyday-huggies",
+        "descricao": "Imagem 11 — o que vem na caixa",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 11 — o que vem na caixa, galeria de PDP da marca Everwear. Reduz dúvida de pós-compra e sustenta o preço com o que é entregue.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: flat lay 1:1\n\nFlat lay photograph of everything included with a pair of small hinged huggie hoop earrings in 18k gold finish.\nItems: the piece itself, the gift box, the card, a polishing cloth and a small care instruction slip.\nLayout: evenly spaced grid on #FAF7F2, shot straight from above, every item fully visible and unoverlapped.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, flat and even, minimal shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of a beaded morse code necklace in gold on a fine chain.\nProduct: a beaded morse code necklace in gold on a fine chain, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro), galeria de PDP da marca Everwear. Define a pessoa que aparece na galeria inteira deste produto. As posições 4 e 7 anexam esta imagem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: retrato 4:5\n\nPortrait photograph of two women, a mother and adult daughter, standing close, wearing a beaded morse code necklace in gold on a fine chain.\nFraming: chest-up, three-quarter angle, the piece clearly visible and in focus on the skin, her face soft-focused but recognizable.\nWardrobe: simple neutral top in cream or oatmeal, nothing that competes with the jewelry.\nSetting: plain warm interior wall, out of focus.\nLighting: shot on a Canon EOS R5 with 85mm f/1.4, shallow depth of field, natural window light from camera left, soft shadow falloff.\nFormat: vertical 4:5, 1800x2250px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 3 — detalhe macro",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 3 — detalhe macro, galeria de PDP da marca Everwear. Mata a objeção de \"parece barato\": mostra o acabamento de perto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nExtreme close-up macro photograph of a beaded morse code necklace in gold on a fine chain.\nFraming: the pendant fills 80% of the frame, resting on #FAF7F2 textured paper.\nDetail: show the clasp, the chain links and the surface finish with honest realism, including the faint tool marks a real piece has.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 4 — cena de uso",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 4 — cena de uso, galeria de PDP da marca Everwear. A peça no dia a dia. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"Say It Quietly\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nLifestyle photograph of the same woman wearing a beaded morse code necklace in gold on a fine chain during a gift being opened at a kitchen table.\nFraming: medium shot, she is doing something ordinary with her hands, the necklace visible at the neckline.\nSetting: warm domestic interior, soft daylight, lived-in but tidy.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 5 — escala na mão",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 5 — escala na mão, galeria de PDP da marca Everwear. Mata a objeção nº 1 em joia, que é tamanho. Sem isso vem a devolução.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: escala 1:1\n\nPhotograph of a woman's open palm holding a beaded morse code necklace in gold on a fine chain.\nPurpose: show TRUE SCALE. The pendant must read as its real size against the hand, not enlarged.\nFraming: top-down, hand fills the frame, natural skin texture and short unpainted nails.\nBackground: #FAF7F2 surface.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 6 — o presente montado",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 6 — o presente montado, galeria de PDP da marca Everwear. O que se compra não é a peça: é o presente pronto para entregar.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: presente 1:1\n\nStill life photograph of a beaded morse code necklace in gold on a fine chain presented inside an open gift box with a handwritten card beside it.\nProps: rigid box lined in #FAF7F2 fabric, a small cream card with real handwriting in ink (illegible cursive, no readable text), a length of narrow ribbon.\nComposition: flat lay, slight diagonal, generous negative space at the top for later text overlay.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, softer, with a gentle natural shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 7 — o momento da entrega",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 7 — o momento da entrega, galeria de PDP da marca Everwear. A emoção da compra. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"Say It Quietly\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nCandid photograph of the same woman receiving the opened gift box containing a beaded morse code necklace in gold on a fine chain, hands of a second person visible offering it.\nExpression: genuine, understated surprise. Not staged joy, not a wide smile.\nSetting: a gift being opened at a kitchen table, warm interior, soft daylight.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 8 — acabamento e gravação",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 8 — acabamento e gravação, galeria de PDP da marca Everwear. Justifica o preço mostrando o que o barato não tem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nMacro photograph of the engraving detail on a beaded morse code necklace in gold on a fine chain.\nDetail: crisp engraved lettering or hallmark on the metal, the depth of the cut catching light, tiny honest imperfection at the edge.\nBackground: #FAF7F2, heavily out of focus.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal, raking light to reveal depth.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 9 — as variantes",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 9 — as variantes, galeria de PDP da marca Everwear. Resolve \"e se ela preferir prata\" antes que a dúvida trave a compra.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\n\nProduct photograph of a beaded morse code necklace in gold on a fine chain shown in its available finishes side by side.\nLayout: the pieces arranged in a row with equal spacing, identical framing and identical lighting on each, so the only visible difference is the metal.\nBackground: seamless solid #FAF7F2.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 10 — lifestyle amplo (banner e anúncio)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 10 — lifestyle amplo (banner e anúncio), galeria de PDP da marca Everwear. É desta imagem que saem o banner da home e o criativo de anúncio. Precisa de espaço vazio para texto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: banner 16:9\n\nWide lifestyle photograph featuring a beaded morse code necklace in gold on a fine chain worn in a gift being opened at a kitchen table.\nComposition: the subject sits in the RIGHT third of the frame; the LEFT half is intentionally empty for headline overlay.\nPalette: warm neutrals matching #FAF7F2, nothing saturated competing with the piece.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands, golden natural light.\nFormat: horizontal 16:9, 2560x1440px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "say-it-quietly",
+        "descricao": "Imagem 11 — o que vem na caixa",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 11 — o que vem na caixa, galeria de PDP da marca Everwear. Reduz dúvida de pós-compra e sustenta o preço com o que é entregue.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: flat lay 1:1\n\nFlat lay photograph of everything included with a beaded morse code necklace in gold on a fine chain.\nItems: the piece itself, the gift box, the card, a polishing cloth and a small care instruction slip.\nLayout: evenly spaced grid on #FAF7F2, shot straight from above, every item fully visible and unoverlapped.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, flat and even, minimal shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of three layered gold chain necklaces at 16, 18 and 20 inches worn together.\nProduct: three layered gold chain necklaces at 16, 18 and 20 inches worn together, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 2 — quem usa (ÂNCORA — gerar e aprovar primeiro), galeria de PDP da marca Everwear. Define a pessoa que aparece na galeria inteira deste produto. As posições 4 e 7 anexam esta imagem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: retrato 4:5\n\nPortrait photograph of a woman in her early 30s in a plain white tee, wearing three layered gold chain necklaces at 16, 18 and 20 inches worn together.\nFraming: chest-up, three-quarter angle, the piece clearly visible and in focus on the skin, her face soft-focused but recognizable.\nWardrobe: simple neutral top in cream or oatmeal, nothing that competes with the jewelry.\nSetting: plain warm interior wall, out of focus.\nLighting: shot on a Canon EOS R5 with 85mm f/1.4, shallow depth of field, natural window light from camera left, soft shadow falloff.\nFormat: vertical 4:5, 1800x2250px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 3 — detalhe macro",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 3 — detalhe macro, galeria de PDP da marca Everwear. Mata a objeção de \"parece barato\": mostra o acabamento de perto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nExtreme close-up macro photograph of three layered gold chain necklaces at 16, 18 and 20 inches worn together.\nFraming: the pendant fills 80% of the frame, resting on #FAF7F2 textured paper.\nDetail: show the clasp, the chain links and the surface finish with honest realism, including the faint tool marks a real piece has.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 4 — cena de uso",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 4 — cena de uso, galeria de PDP da marca Everwear. A peça no dia a dia. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"The Stack\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nLifestyle photograph of the same woman wearing three layered gold chain necklaces at 16, 18 and 20 inches worn together during a neutral studio-lit portrait from the collarbone up.\nFraming: medium shot, she is doing something ordinary with her hands, the necklace visible at the neckline.\nSetting: warm domestic interior, soft daylight, lived-in but tidy.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 5 — escala na mão",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 5 — escala na mão, galeria de PDP da marca Everwear. Mata a objeção nº 1 em joia, que é tamanho. Sem isso vem a devolução.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: escala 1:1\n\nPhotograph of a woman's open palm holding three layered gold chain necklaces at 16, 18 and 20 inches worn together.\nPurpose: show TRUE SCALE. The pendant must read as its real size against the hand, not enlarged.\nFraming: top-down, hand fills the frame, natural skin texture and short unpainted nails.\nBackground: #FAF7F2 surface.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 6 — o presente montado",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 6 — o presente montado, galeria de PDP da marca Everwear. O que se compra não é a peça: é o presente pronto para entregar.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: presente 1:1\n\nStill life photograph of three layered gold chain necklaces at 16, 18 and 20 inches worn together presented inside an open gift box with a handwritten card beside it.\nProps: rigid box lined in #FAF7F2 fabric, a small cream card with real handwriting in ink (illegible cursive, no readable text), a length of narrow ribbon.\nComposition: flat lay, slight diagonal, generous negative space at the top for later text overlay.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, softer, with a gentle natural shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 7 — o momento da entrega",
+        "referencia_cena_arquivo": null,
+        "anexar": "imagem 2",
+        "prompt": "CONTEXTO: Imagem 7 — o momento da entrega, galeria de PDP da marca Everwear. A emoção da compra. Mesma pessoa da imagem 2.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\nREFERENCIA A ANEXAR: imagem 2 (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nREFERENCE TO ATTACH: the approved image 2 of \"The Stack\". This reference has PRIORITY over any description for the person's face, hair and skin tone: it must be THE SAME WOMAN, not a lookalike.\nCandid photograph of the same woman receiving the opened gift box containing three layered gold chain necklaces at 16, 18 and 20 inches worn together, hands of a second person visible offering it.\nExpression: genuine, understated surprise. Not staged joy, not a wide smile.\nSetting: a neutral studio-lit portrait from the collarbone up, warm interior, soft daylight.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 8 — acabamento e gravação",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 8 — acabamento e gravação, galeria de PDP da marca Everwear. Justifica o preço mostrando o que o barato não tem.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: macro 1:1\n\nMacro photograph of the engraving detail on three layered gold chain necklaces at 16, 18 and 20 inches worn together.\nDetail: crisp engraved lettering or hallmark on the metal, the depth of the cut catching light, tiny honest imperfection at the edge.\nBackground: #FAF7F2, heavily out of focus.\nLighting: shot on a 100mm macro lens, f/8, focus stacked for full pendant sharpness, controlled reflection on the metal, raking light to reveal depth.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 9 — as variantes",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 9 — as variantes, galeria de PDP da marca Everwear. Resolve \"e se ela preferir prata\" antes que a dúvida trave a compra.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: horizontal 3:2\n\nProduct photograph of three layered gold chain necklaces at 16, 18 and 20 inches worn together shown in its available finishes side by side.\nLayout: the pieces arranged in a row with equal spacing, identical framing and identical lighting on each, so the only visible difference is the metal.\nBackground: seamless solid #FAF7F2.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: horizontal 3:2, 2400x1600px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 10 — lifestyle amplo (banner e anúncio)",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 10 — lifestyle amplo (banner e anúncio), galeria de PDP da marca Everwear. É desta imagem que saem o banner da home e o criativo de anúncio. Precisa de espaço vazio para texto.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: banner 16:9\n\nWide lifestyle photograph featuring three layered gold chain necklaces at 16, 18 and 20 inches worn together worn in a neutral studio-lit portrait from the collarbone up.\nComposition: the subject sits in the RIGHT third of the frame; the LEFT half is intentionally empty for headline overlay.\nPalette: warm neutrals matching #FAF7F2, nothing saturated competing with the piece.\nLighting: shot on a 35mm f/2, natural available light, candid framing, slight motion in the hands, golden natural light.\nFormat: horizontal 16:9, 2560x1440px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-stack",
+        "descricao": "Imagem 11 — o que vem na caixa",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 11 — o que vem na caixa, galeria de PDP da marca Everwear. Reduz dúvida de pós-compra e sustenta o preço com o que é entregue.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: flat lay 1:1\n\nFlat lay photograph of everything included with three layered gold chain necklaces at 16, 18 and 20 inches worn together.\nItems: the piece itself, the gift box, the card, a polishing cloth and a small care instruction slip.\nLayout: evenly spaced grid on #FAF7F2, shot straight from above, every item fully visible and unoverlapped.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card, flat and even, minimal shadow.\nFormat: square 1:1, 2000x2000px.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-anchor-chain",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of Corrente lisa 4mm, prata 925 com banho ouro 18k.\nProduct: Corrente lisa 4mm, prata 925 com banho ouro 18k, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "her-birthstone",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of Colar com pedra de nascimento, aço inox banhado.\nProduct: Colar com pedra de nascimento, aço inox banhado, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "the-cuff",
+        "descricao": "Imagem 1 — packshot em fundo liso",
+        "referencia_cena_arquivo": null,
+        "anexar": null,
+        "prompt": "CONTEXTO: Imagem 1 — packshot em fundo liso, galeria de PDP da marca Everwear. A primeira imagem de TODOS os produtos e a que forma a grade da coleção. Fundo idêntico em todo o catálogo.\nMARCA: Coloque e esqueça. Não sai, não escurece, não dá alergia.\nFORMATO: packshot 2000x2000\n\nProduct photograph of Bracelete rígido aço inox banhado.\nProduct: Bracelete rígido aço inox banhado, laid in a soft relaxed curve, centered, filling about 70% of the frame.\nBackground: seamless solid #FAF7F2, edge to edge, no props, no shadow gradient, no texture.\nLighting: shot on a Phase One XF with 120mm macro, f/11, focus stacked, studio strobe with large softbox and white bounce card.\nFormat: square 1:1, 2000x2000px, product perfectly centered with even margins.\nPhotorealistic, real photograph, natural skin texture with visible pores and fine lines, no beauty retouching, no plastic skin, no AI look, no extra fingers, no warped jewelry, no text, no watermark, no logo."
+      }
+    ]
+  },
+  "_pendencias": [
+    "4 produto(s) sem link direto de fornecedor: sem ele o `produto-real.js` da /montar-loja não tem foto para baixar e a imagem nova sai com a peça inventada",
+    "4 de 8 produto(s) sem foto do fornecedor em `imagens`: nesses o `produto-real.js` da /montar-loja não tem o que baixar e a imagem gerada sai com a peça inventada. O link direto está em `fornecedor_url`, então é um clique no Passo 5",
+    "as 6 páginas saem com `corpo_html` vazio: política é texto jurídico do operador e a skill não escreve promessa de frete, prazo nem reembolso no lugar dele. Promessa publicada vincula"
+  ]
+}

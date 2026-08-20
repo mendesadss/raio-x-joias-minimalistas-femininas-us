@@ -1,0 +1,237 @@
+{
+ "gerado": "2026-08-19",
+ "para_que": "Referência visual obrigatória na geração dos prompts de imagem. São produtos REAIS das lojas que vendem neste nicho, com preço e loja de origem.",
+ "total": 23,
+ "imagens": [
+  {
+   "arquivo": "atoleajewelry-com__sun-pendant.jpg",
+   "loja": "atoleajewelry.com",
+   "produto": "Sun Pendant",
+   "preco": 29.95,
+   "ticket_da_loja": 48.95,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0459/0744/3880/products/gold-sun-pendant.jpg?v=1662671610",
+   "kb": 85
+  },
+  {
+   "arquivo": "atoleajewelry-com__linea-cuff.jpg",
+   "loja": "atoleajewelry.com",
+   "produto": "Linea Cuff",
+   "preco": 25.95,
+   "ticket_da_loja": 48.95,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0459/0744/3880/files/bold-cuff-gold.jpg?v=1762585067",
+   "kb": 651
+  },
+  {
+   "arquivo": "atoleajewelry-com__sun-stud-earrings.jpg",
+   "loja": "atoleajewelry.com",
+   "produto": "Sun Stud Earrings",
+   "preco": 23.95,
+   "ticket_da_loja": 48.95,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0459/0744/3880/files/sun_stud_earrings.jpg?v=1718014778",
+   "kb": 978
+  },
+  {
+   "arquivo": "beautifulearthboutique-com__selene-silver-moonstone-ring.jpg",
+   "loja": "beautifulearthboutique.com",
+   "produto": "Selene Silver Moonstone Ring",
+   "preco": 31.95,
+   "ticket_da_loja": 28.95,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0315/5827/1111/files/selene-silver-moonstone-ring-8177966.jpg?v=1787145070",
+   "kb": 139
+  },
+  {
+   "arquivo": "beautifulearthboutique-com__selene-gold-moonstone-ring.jpg",
+   "loja": "beautifulearthboutique.com",
+   "produto": "Selene Gold Moonstone Ring",
+   "preco": 31.95,
+   "ticket_da_loja": 28.95,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0315/5827/1111/files/selene-gold-moonstone-ring-9128000.jpg?v=1787145070",
+   "kb": 183
+  },
+  {
+   "arquivo": "beautifulearthboutique-com__tara-gold-bangle.png",
+   "loja": "beautifulearthboutique.com",
+   "produto": "Tara Gold Bangle",
+   "preco": 31.95,
+   "ticket_da_loja": 28.95,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0315/5827/1111/files/tara-gold-bangle-262297.png?v=1736296761",
+   "kb": 74
+  },
+  {
+   "arquivo": "indigolune-com__eye-colour-ring.jpg",
+   "loja": "indigolune.com",
+   "produto": "Eye Colour Ring",
+   "preco": 65,
+   "ticket_da_loja": 60,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0934/6510/files/eye-colour-ring-gif-imagery.gif?v=1786524637",
+   "kb": 1900
+  },
+  {
+   "arquivo": "indigolune-com__pia-gemstone-ring.jpg",
+   "loja": "indigolune.com",
+   "produto": "Pia Gemstone Ring",
+   "preco": 45,
+   "ticket_da_loja": 60,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0934/6510/files/Pia-gemstone-silver-GIF-_1.gif?v=1785163979",
+   "kb": 1124
+  },
+  {
+   "arquivo": "indigolune-com__liora-bangle.jpg",
+   "loja": "indigolune.com",
+   "produto": "Liora Bangle",
+   "preco": 60,
+   "ticket_da_loja": 60,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0934/6510/files/LioraBangle.jpg?v=1785245066",
+   "kb": 140
+  },
+  {
+   "arquivo": "veinci-com__striped-hanging-toiletry-bag.jpg",
+   "loja": "veinci.com",
+   "produto": "Striped Hanging Toiletry Bag",
+   "preco": 38,
+   "ticket_da_loja": 38,
+   "selo": "MODELAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0820/4999/0943/files/01.png_202608191110_2a0c9515-ee04-4fa1-ab14-50933ff6abf3.jpg?v=1787158276",
+   "kb": 130
+  },
+  {
+   "arquivo": "veinci-com__sparkling-clear-crossbody-bag.jpg",
+   "loja": "veinci.com",
+   "produto": "Sparkling Clear Crossbody Bag",
+   "preco": 37,
+   "ticket_da_loja": 38,
+   "selo": "MODELAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0820/4999/0943/files/Remove_logo_and_upscale_image_202608191110.jpg?v=1787157759",
+   "kb": 183
+  },
+  {
+   "arquivo": "veinci-com__elegant-cz-accented-wing-necklace-earrings-set.jpg",
+   "loja": "veinci.com",
+   "produto": "Elegant CZ Accented Wing Necklace & Earrings Set",
+   "preco": 37,
+   "ticket_da_loja": 38,
+   "selo": "MODELAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0820/4999/0943/files/Image_resolution_enhancement_and__202608191110.jpg?v=1787157696",
+   "kb": 221
+  },
+  {
+   "arquivo": "avariajewelry-com__anais-floral-drop-necklace.png",
+   "loja": "avariajewelry.com",
+   "produto": "Anais Floral Drop Necklace",
+   "preco": 64,
+   "ticket_da_loja": 44,
+   "selo": "MODELAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0159/8829/3686/files/v_P820-gold.png?v=1786469331",
+   "kb": 73
+  },
+  {
+   "arquivo": "avariajewelry-com__chloe-blossom-bracelet.png",
+   "loja": "avariajewelry.com",
+   "produto": "Chloe Blossom Bracelet",
+   "preco": 52,
+   "ticket_da_loja": 44,
+   "selo": "MODELAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0159/8829/3686/files/v_TXE025-white-gold.png?v=1786469330",
+   "kb": 411
+  },
+  {
+   "arquivo": "avariajewelry-com__chloe-station-necklace.png",
+   "loja": "avariajewelry.com",
+   "produto": "Chloe Station Necklace",
+   "preco": 54,
+   "ticket_da_loja": 44,
+   "selo": "MODELAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0159/8829/3686/files/v_TXP025-white-gold.png?v=1786469325",
+   "kb": 139
+  },
+  {
+   "arquivo": "oliviajewelry-com__classic-tennis-bracelet.webp",
+   "loja": "oliviajewelry.com",
+   "produto": "Classic Tennis Bracelet",
+   "preco": 44,
+   "ticket_da_loja": 54,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0549/7084/3221/files/Mask_group_51c20a88-bca1-4e35-94ed-bfc3c5a6810a.webp?v=1756281369",
+   "kb": 134
+  },
+  {
+   "arquivo": "oliviajewelry-com__baguette-birthstone-band-ring.webp",
+   "loja": "oliviajewelry.com",
+   "produto": "Baguette Birthstone Band Ring",
+   "preco": 46,
+   "ticket_da_loja": 54,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0549/7084/3221/files/birthstone_ring_11.webp?v=1746583822",
+   "kb": 42
+  },
+  {
+   "arquivo": "oliviajewelry-com__bubble-heart-initial-necklace.webp",
+   "loja": "oliviajewelry.com",
+   "produto": "Bubble Heart Initial Necklace",
+   "preco": 68,
+   "ticket_da_loja": 54,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0549/7084/3221/files/Bubble_Heart_Initial_Necklace-5.webp?v=1783648316",
+   "kb": 116
+  },
+  {
+   "arquivo": "tulas-co__duo-birthstone-ring.png",
+   "loja": "tulas.co",
+   "produto": "Duo Birthstone Ring",
+   "preco": 46,
+   "ticket_da_loja": 46,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0623/7801/6858/files/ChatGPTImageAug18_2026_05_33_29PM_1_304bc06b-ea4e-4d45-a39c-78e67c18a873.png?v=1787088993",
+   "kb": 1962
+  },
+  {
+   "arquivo": "tulas-co__signature-name-birthstone-necklace.png",
+   "loja": "tulas.co",
+   "produto": "Signature Name & Birthstone Necklace",
+   "preco": 48,
+   "ticket_da_loja": 46,
+   "selo": "OBSERVAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0623/7801/6858/files/ChatGPTImageAug18_2026_03_29_30PM_4.png?v=1787081427",
+   "kb": 2113
+  },
+  {
+   "arquivo": "sylviangrant-com__minimal-thin-hoops.jpg",
+   "loja": "sylviangrant.com",
+   "produto": "Minimal Thin Hoops",
+   "preco": 39,
+   "ticket_da_loja": 39,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0762/7620/3820/files/Sylvian_Grant_Minimal_Thin_Hoops_product_sivler_1.jpg?v=1766597195",
+   "kb": 45
+  },
+  {
+   "arquivo": "sylviangrant-com__classic-pearl-studs.jpg",
+   "loja": "sylviangrant.com",
+   "produto": "Classic Pearl Studs",
+   "preco": 59,
+   "ticket_da_loja": 39,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0762/7620/3820/files/Sylvian_Grant_Classic_Pearl_Studs_product_sivler_1.jpg?v=1766597137",
+   "kb": 35
+  },
+  {
+   "arquivo": "sylviangrant-com__classic-diamond-studs.jpg",
+   "loja": "sylviangrant.com",
+   "produto": "Classic Diamond Studs",
+   "preco": 49,
+   "ticket_da_loja": 39,
+   "selo": "IGNORAR",
+   "url_original": "https://cdn.shopify.com/s/files/1/0762/7620/3820/files/Sylvian_Grant_Classic_Diamond_Studs_product_sivler_1.jpg?v=1766597035",
+   "kb": 40
+  }
+ ]
+}
